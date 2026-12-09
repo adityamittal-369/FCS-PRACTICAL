@@ -1,0 +1,25 @@
+EXPERIMENT 7 – PROGRAM / COMMANDS
+
+BASIC GIT WORKFLOW
+
+1. Configure Git user name and email:
+   git config --global user.name "Your Name"
+   git config --global user.email "you@example.com"
+
+2. Create a directory and initialize repository:
+   mkdir git-demo
+   cd git-demo
+   git init
+
+3. Create a file and check repository status:
+   touch README.md
+   git status
+
+4. Add file to staging:
+   git add README.md
+
+5. Commit:
+   git commit -m "Initial commit"
+
+6. View commit history:
+   git log

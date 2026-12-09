@@ -1,0 +1,38 @@
+EXPERIMENT 4 – PROGRAM / COMMANDS
+
+su
+sudo
+man <command>
+help
+history
+who
+whoami
+id
+uname
+uname -a
+uname -s
+uname -v
+uname -r
+uname -p
+uname -o
+uptime
+uptime -p
+uptime -h
+uptime -s
+free
+tty
+cal
+cal <month> <year>
+cal <year>
+date
+date "+%d/%m/%y"
+date "+%H:%M:%S"
+date "+%y"
+date "+%B"
+date "+%A"
+date -d "Tomorrow"
+date -d "Yesterday"
+date -d "Month Ago"
+hostname
+reboot
+clear

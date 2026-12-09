@@ -1,0 +1,3 @@
+EXPERIMENT 1 – AIM
+
+To install, configure and customize Linux; understand the GCC compiler, compilation and execution of programs, time stamping in Linux, and automation of program execution using a Makefile.

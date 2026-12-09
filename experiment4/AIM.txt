@@ -1,0 +1,3 @@
+EXPERIMENT 4 – AIM
+
+To execute basic and user-status commands such as su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot and clear with their options.

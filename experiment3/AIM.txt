@@ -1,0 +1,3 @@
+EXPERIMENT 3 – AIM
+
+To execute directory-oriented Linux commands: cd, pwd, mkdir and rmdir with their options.

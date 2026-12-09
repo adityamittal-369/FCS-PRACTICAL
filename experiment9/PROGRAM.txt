@@ -1,0 +1,17 @@
+EXPERIMENT 9 – PROGRAM / COMMANDS
+
+GITHUB AND REMOTE REPOSITORY WORKFLOW
+
+1. Create a GitHub account and a new repository.
+2. Create a local repository and make a commit.
+3. Connect the local repository to GitHub and push:
+   git remote add origin <repository_url>
+   git branch -M main
+   git push -u origin main
+
+4. Verify the files on GitHub.
+5. Edit README.md on GitHub and pull the change:
+   git pull origin main
+
+6. Clone a repository:
+   git clone <repository_url>

@@ -1,0 +1,3 @@
+EXPERIMENT 12 – AIM
+
+To understand virtualization by creating and using a virtual machine in a virtualization environment.

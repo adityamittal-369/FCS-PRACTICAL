@@ -1,0 +1,16 @@
+EXPERIMENT 3 – PROGRAM / COMMANDS
+
+cd
+cd <directory_name>
+cd ..
+cd /
+
+pwd
+
+mkdir <directory_name>
+mkdir -p <parent_directory>/<child_directory>
+
+rmdir <directory_name>
+rmdir -p <directory_name>
+
+The commands are used to change directory, display the present working directory, create directories and remove empty directories.

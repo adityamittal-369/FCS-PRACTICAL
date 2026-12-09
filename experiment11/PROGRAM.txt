@@ -1,0 +1,11 @@
+EXPERIMENT 11 – PROGRAM / COMMANDS
+
+CLOUD VIRTUAL MACHINE – GOOGLE CLOUD
+
+1. Sign in to Google Cloud Console and create or select a project.
+2. Open Compute Engine → VM instances and click Create instance.
+3. Enter a VM name, choose region and zone, select a small machine type (for example, e2-micro), and choose Ubuntu 22.04 LTS as the boot disk.
+4. Click Create.
+5. When the instance is running, click SSH to open a terminal.
+6. Perform basic Linux operations on the cloud VM.
+7. Stop or delete the VM when finished.

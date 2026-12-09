@@ -1,0 +1,41 @@
+EXPERIMENT 2 – PROGRAM / COMMANDS
+
+LINUX FILE AND NAVIGATION COMMANDS
+
+ls
+ls <directory_name>
+ls /
+ls ..
+ls ../..
+ls -l
+ls -a
+ls -s
+ls -d */
+ls -l > filename
+
+cd
+cd <directory_name>
+cd ..
+cd /
+
+cp <file_name> <directory_name>
+cp <file1> <file2> <directory_name>
+cp <file1> <file2>
+cp -i <file_name> <directory_name>
+cp -r <directory1> <directory2>
+
+mv <file1> <file2>
+mv <file_name> <directory_name>
+mv -i <file_name> <directory_name>
+mv <directory1> <directory2>
+
+rm <file_name>
+rm -r <directory_name>
+rm -i <file_name>
+
+cat > <file_name>
+cat <file_name>
+cat <file1> <file2>
+less <file_name>
+whereis <command>
+whatis <command>

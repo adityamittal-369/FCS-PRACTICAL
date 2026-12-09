@@ -1,0 +1,3 @@
+EXPERIMENT 5 – AIM
+
+To write programs to create and manage processes using system calls such as fork(), exec() and wait(), and study parent-child relationships and process lifecycle behaviour in Linux.

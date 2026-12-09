@@ -1,0 +1,31 @@
+EXPERIMENT 1 – PROGRAM / COMMANDS
+
+EXPERIMENT 1(a) – LINUX INSTALLATION
+1. Download and install VirtualBox.
+2. Download the Ubuntu Linux ISO file.
+3. Create a new virtual machine.
+4. Allocate RAM and processors.
+5. Create a virtual hard disk.
+6. Start the VM and install Linux.
+
+EXPERIMENT 1(b) – GCC COMPILATION
+1. Open Terminal.
+2. Create a directory: mkdir gcc-demo
+3. Enter it: cd gcc-demo
+4. Create a C source file using a text editor.
+5. Compile: gcc -o hello hello.c
+6. Run: ./hello
+
+EXPERIMENT 1(c) – TIME STAMPING
+touch file.txt
+stat file.txt
+cat file.txt
+touch -m file.txt
+touch -a file.txt
+
+EXPERIMENT 1(d) – MAKEFILE
+The practical describes compiling main.c, hello.c and add.c with header.h using a Makefile.
+Run the build command: make
+Run the executable: ./ff
+
+Note: The practical file explains the Makefile workflow but does not provide the actual Makefile text.

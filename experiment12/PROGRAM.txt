@@ -1,0 +1,12 @@
+EXPERIMENT 12 – PROGRAM / COMMANDS
+
+VIRTUALIZATION USING VIRTUALBOX
+
+1. Install VirtualBox and download the Ubuntu ISO image.
+2. Create a new virtual machine.
+3. Allocate RAM and the number of processors.
+4. Create a virtual hard disk.
+5. Start the VM with the ISO attached and install the guest operating system.
+6. Use the virtual machine to run Linux commands, for example:
+   uname -a
+   free

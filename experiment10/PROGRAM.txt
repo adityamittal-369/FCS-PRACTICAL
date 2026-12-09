@@ -1,0 +1,14 @@
+EXPERIMENT 10 – PROGRAM / COMMANDS
+
+CLOUD COMPUTING
+
+CLOUD SERVICE MODELS
+1. IaaS (Infrastructure as a Service): Provides virtual machines, storage and networks on demand. The user manages the operating system and applications. Examples: Amazon EC2, Google Compute Engine.
+2. PaaS (Platform as a Service): Provides a platform to build and deploy applications without managing servers or the operating system. Examples: Google App Engine, Heroku.
+3. SaaS (Software as a Service): Provides ready-to-use software over the Internet through a browser. Examples: Gmail, Google Docs.
+
+CLOUD DEPLOYMENT MODELS
+1. Public cloud: Owned and operated by a third-party provider and shared by many customers over the Internet.
+2. Private cloud: Used exclusively by a single organization.
+3. Hybrid cloud: A combination of public and private clouds.
+4. Community cloud: Shared by several organizations with common requirements.

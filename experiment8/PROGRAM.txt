@@ -1,0 +1,14 @@
+EXPERIMENT 8 – PROGRAM / COMMANDS
+
+BASIC LINUX COMMAND-LINE OPERATIONS
+
+pwd
+mkdir <directory_name>
+mkdir -p <parent>/<child>
+cd <directory_name>
+ls
+cp <source_file> <destination>
+cat <file_name>
+man <command>
+help
+whatis <command>

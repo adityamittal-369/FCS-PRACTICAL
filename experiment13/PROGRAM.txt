@@ -1,0 +1,17 @@
+EXPERIMENT 13 – PROGRAM / COMMANDS
+
+SYSTEM PERFORMANCE MONITORING
+
+top
+free
+vmstat
+iostat
+htop
+
+- top: Displays running processes with CPU and memory usage.
+- free: Shows free and used RAM.
+- vmstat: Reports virtual memory, process and CPU statistics.
+- iostat: Reports CPU and disk input/output statistics. Install with:
+  sudo apt install sysstat
+- htop: Interactive process viewer. Install with:
+  sudo apt install htop

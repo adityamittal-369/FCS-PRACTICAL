@@ -1,0 +1,18 @@
+EXPERIMENT 6 – PROGRAM / COMMANDS
+
+MEMORY-MANAGEMENT COMMANDS
+
+free
+vmstat
+vmstat 1 3
+vmstat -s
+
+sbrk(): Changes the program break (the end of the heap) and returns the previous break.
+malloc(): Allocates a block of memory from the heap.
+free(): Releases dynamically allocated memory.
+
+The practical asks to create a C program demonstrating sbrk() and malloc(), then compile and execute it with GCC. The actual C source listing is not present in the extracted text of the practical file.
+
+Compile/run format:
+gcc program.c -o program
+./program
